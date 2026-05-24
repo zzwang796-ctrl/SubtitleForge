@@ -1,0 +1,33 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+pipeline_output/
+*.mp4
+*.wav
+*.mp3
+*.m4a
+
+# Temp / work files
+.python-scripts/
+.tool-results/
+temp/
