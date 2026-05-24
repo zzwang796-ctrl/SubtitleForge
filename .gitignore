@@ -31,3 +31,4 @@ pipeline_output/
 .python-scripts/
 .tool-results/
 temp/
+ffmpeg/
